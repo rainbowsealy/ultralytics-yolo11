@@ -1,0 +1,8 @@
+# HelmetAndVest.yaml
+path: D:\DeepLearning\ultralytics-8.3.163\ultralytics-8.3.163\datasets\HelmetAndVest  # 绝对路径，更可靠
+train: images/train    # 相对于path的路径
+val: images/val        # 注意这里是 val，不是 valid
+test: images/test      # 如果你有test文件夹，否则可以删除这行
+
+nc: 6
+names: ['blue helmet', 'person', 'red helmet', 'vest', 'white helmet', 'yellow helmet']
